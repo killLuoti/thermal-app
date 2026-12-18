@@ -13,6 +13,7 @@
 | 签名 | Release keystore（`signing/thermal-release.jks`，本地保管不随仓库分发），APK Signature Scheme v2 |
 | APK | `dist/ThermalCamera-v1.0.0.apk`（48,592,732 B） |
 | SHA-256 | `27389c8ea831c3f0d897e4867b9ad636487dbeac1288a55f72f33b46f5b973ac` |
+| 启动图标 | 深色圆角底 + 橙→红温度计（`tools/gen_logo.py`，`app/src/main/res/mipmap-*/ic_launcher.png`） |
 
 ## 功能清单（v1.0.0）
 
