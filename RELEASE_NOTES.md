@@ -54,6 +54,7 @@ adb connect 192.168.18.209:38873
 adb install -r dist/ThermalCamera-v1.0.0.apk
 # 首次启动：
 # 1) 若出现系统权限审核页（ReviewPermissionsActivity）点“确认”(656,1136)
+# （另：使用应用时禁止屏幕超时：MainActivity 窗口 FLAG_KEEP_SCREEN_ON）
 # 2) 出现 USB 权限弹窗“要允许 Thermal Camera 访问 VIDEO DEMO 吗？”勾选“一律打开”并点“确定”(582,757)
 ```
 

@@ -25,6 +25,7 @@
 - AI：YOLO 检测 + 框内温度融合（min/max/avg + 背景温差）+ IoU 跟踪（ID/时长/温度变化）；GPU/CPU 自动降级
 - 记录：`.threc` 原始帧录像（时间戳 + Y 平面），录像列表与回放（播放/暂停/单帧/滑块/重算测温），PDF 报告
 - 界面：暗色专业热像仪布局（预览圆角卡片 + 状态胶囊 + MAX/MIN/AVG 卡片 + 工具/阈值行 + TREND/HIST 图表 + 底部五键导航）
+- 使用应用时禁止屏幕超时（MainActivity 窗口 `FLAG_KEEP_SCREEN_ON`）
 
 ## 构建
 

@@ -5,6 +5,7 @@ import android.content.pm.PackageManager
 import android.os.Bundle
 import android.util.Log
 import android.view.KeyEvent
+import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import com.thermal.analysis.PaletteLuts
@@ -22,6 +23,8 @@ class MainActivity : ComponentActivity() {
         window.statusBarColor = android.graphics.Color.parseColor("#0A0E14")
         window.navigationBarColor = android.graphics.Color.parseColor("#0A0E14")
         window.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(android.graphics.Color.parseColor("#0A0E14")))
+        // 保持应用在前台时屏幕不超时（禁止屏幕超时）
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         loadPaletteLuts()
         thermal = ThermalViewModel()
         paletteVm = PaletteViewModel()
