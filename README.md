@@ -44,6 +44,10 @@ export ANDROID_HOME=/home/luo/android-sdk
 
 Release 签名配置在 `app/build.gradle`（读取 `signing/keystore.properties`），产物输出到 `dist/ThermalCamera-v1.0.0.apk`，并用 build-tools 34.0.0 的 `apksigner verify` / `zipalign -c 4` 校验。
 
+## 图标
+
+启动图标为深色圆角底 + 橙→红温度计（Thermometer）形图标，通过 `tools/gen_logo.py` 生成（`app/src/main/res/mipmap-*/ic_launcher.png`，manifest `android:icon="@mipmap/ic_launcher"`）。
+
 ## 安装与首次启动
 
 ```bash

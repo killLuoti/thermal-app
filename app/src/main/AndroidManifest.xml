@@ -5,7 +5,8 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <application
         android:name=".ThermalApplication"
-        android:label="Thermal Camera">
+        android:label="Thermal Camera"
+        android:icon="@mipmap/ic_launcher">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
