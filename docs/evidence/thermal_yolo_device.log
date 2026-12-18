@@ -1,0 +1,10 @@
+--------- beginning of system
+--------- beginning of main
+12-18 00:06:31.778 20924 20990 W AiPipeline: GPU delegate unavailable, fallback to CPU: IllegalArgumentException: Internal error: Error applying delegate: 
+12-18 00:06:31.814 20924 20990 I AiPipeline: input shape=[1, 256, 256, 3] mode=yolo
+12-18 00:06:31.814 20924 20990 I AiPipeline: model loaded: model=yolo delegate=cpu
+12-18 00:06:47.116 20924 20990 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=309.85 ms n=25 dets=3
+12-18 00:07:02.724 20924 20990 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=342.42 ms n=50 dets=3
+12-18 00:07:18.620 20924 20990 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=336.68 ms n=75 dets=3
+12-18 00:07:34.589 20924 20990 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=340.76 ms n=100 dets=2
+12-18 00:07:50.653 20924 20990 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=356.05 ms n=125 dets=3

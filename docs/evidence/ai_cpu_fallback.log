@@ -1,0 +1,7 @@
+# CPU 降级路径（临时移除 tensorflow-lite-gpu-api 使 GpuDelegateFactory$Options 缺失 → GPU delegate 抛出 → 自动降级 CPU）
+12-17 22:05:21.417 18287 18352 W AiPipeline: GPU delegate unavailable, fallback to CPU: NoClassDefFoundError: Failed resolution of: Lorg/tensorflow/lite/gpu/GpuDelegateFactory$Options;
+12-17 22:05:21.443 18287 18352 I AiPipeline: model loaded: model=placeholder_v0 delegate=cpu
+12-17 22:05:21.457 18287 18352 W AiPipeline: AI inference slow: 45.36 ms
+12-17 22:05:22.368 18287 18352 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=cpu ready=true infer=1.09 ms n=25 dets=1
+12-17 22:05:23.392 18287 18352 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=cpu ready=true infer=1.08 ms n=50 dets=1
+12-17 22:05:38.xxx 18287 18331 I GlPreviewRenderer: GlPreview fps=24.4, recv=25, render=25, drop=0   (CPU 降级时预览稳态 avg=24.36, n=11, drop=0)

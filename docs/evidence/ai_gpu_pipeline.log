@@ -1,0 +1,27 @@
+--------- beginning of system
+--------- beginning of main
+12-17 22:07:26.259 18523 18587 I AiPipeline: model loaded: model=placeholder_v0 delegate=gpu
+12-17 22:07:26.299 18523 18587 W AiPipeline: AI inference slow: 210.51 ms
+12-17 22:07:27.216 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=7.50 ms n=25 dets=1
+12-17 22:07:28.227 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=6.76 ms n=50 dets=1
+12-17 22:07:29.256 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=9.10 ms n=75 dets=1
+12-17 22:07:30.279 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=7.31 ms n=100 dets=1
+12-17 22:07:31.296 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=5.82 ms n=125 dets=1
+12-17 22:07:32.320 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=6.68 ms n=150 dets=1
+12-17 22:07:33.355 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=8.17 ms n=175 dets=1
+12-17 22:07:34.371 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=10.31 ms n=200 dets=1
+12-17 22:07:35.400 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=10.81 ms n=225 dets=1
+12-17 22:07:36.418 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=8.87 ms n=250 dets=1
+12-17 22:07:37.443 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=10.88 ms n=275 dets=1
+12-17 22:07:38.147 18523 18587 W AiPipeline: AI inference slow: 28.26 ms
+12-17 22:07:38.476 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=10.33 ms n=300 dets=1
+12-17 22:07:39.490 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=10.33 ms n=325 dets=1
+12-17 22:07:40.515 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=9.81 ms n=350 dets=1
+12-17 22:07:41.542 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=12.84 ms n=375 dets=1
+12-17 22:07:42.562 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=7.99 ms n=400 dets=1
+12-17 22:07:43.598 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=17.69 ms n=425 dets=1
+12-17 22:07:44.606 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=6.35 ms n=450 dets=1
+12-17 22:07:45.636 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=8.96 ms n=475 dets=1
+12-17 22:07:46.660 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=6.82 ms n=500 dets=1
+12-17 22:07:47.686 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=11.20 ms n=525 dets=1
+12-17 22:07:48.703 18523 18587 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=6.33 ms n=550 dets=1

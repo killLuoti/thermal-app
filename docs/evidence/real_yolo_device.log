@@ -1,0 +1,113 @@
+--------- beginning of system
+--------- beginning of main
+12-17 23:17:23.886 20196 20262 I AiPipeline: input shape=[1, 512, 512, 3] mode=yolo
+12-17 23:17:23.887 20196 20262 I AiPipeline: model loaded: model=yolo delegate=gpu
+12-17 23:17:24.579 20196 20262 W AiPipeline: AI inference slow: 5306.52 ms
+12-17 23:17:24.579 20196 20262 W AiPipeline: GPU delegate too slow for this model (5307 ms first inference); switching to CPU
+12-17 23:18:11.208 20196 20262 I AiPipeline: input shape=[1, 512, 512, 3] mode=yolo
+12-17 23:18:11.208 20196 20262 I AiPipeline: model loaded: model=yolo delegate=cpu
+12-17 23:18:12.088 20196 20262 W AiPipeline: AI inference slow: 878.90 ms
+12-17 23:18:12.863 20196 20262 W AiPipeline: AI inference slow: 774.68 ms
+12-17 23:18:13.642 20196 20262 W AiPipeline: AI inference slow: 778.79 ms
+12-17 23:18:14.422 20196 20262 W AiPipeline: AI inference slow: 779.74 ms
+12-17 23:18:15.202 20196 20262 W AiPipeline: AI inference slow: 780.29 ms
+12-17 23:18:15.988 20196 20262 W AiPipeline: AI inference slow: 785.14 ms
+12-17 23:18:16.767 20196 20262 W AiPipeline: AI inference slow: 778.29 ms
+12-17 23:18:17.548 20196 20262 W AiPipeline: AI inference slow: 780.55 ms
+12-17 23:18:18.329 20196 20262 W AiPipeline: AI inference slow: 780.80 ms
+12-17 23:18:19.116 20196 20262 W AiPipeline: AI inference slow: 786.17 ms
+12-17 23:18:19.903 20196 20262 W AiPipeline: AI inference slow: 787.07 ms
+12-17 23:18:20.683 20196 20262 W AiPipeline: AI inference slow: 779.77 ms
+12-17 23:18:21.458 20196 20262 W AiPipeline: AI inference slow: 775.00 ms
+12-17 23:18:22.241 20196 20262 W AiPipeline: AI inference slow: 782.90 ms
+12-17 23:18:23.058 20196 20262 W AiPipeline: AI inference slow: 815.69 ms
+12-17 23:18:23.859 20196 20262 W AiPipeline: AI inference slow: 800.36 ms
+12-17 23:18:24.648 20196 20262 W AiPipeline: AI inference slow: 788.36 ms
+12-17 23:18:25.428 20196 20262 W AiPipeline: AI inference slow: 779.64 ms
+12-17 23:18:26.209 20196 20262 W AiPipeline: AI inference slow: 781.34 ms
+12-17 23:18:27.002 20196 20262 W AiPipeline: AI inference slow: 792.01 ms
+12-17 23:18:27.784 20196 20262 W AiPipeline: AI inference slow: 781.53 ms
+12-17 23:18:28.571 20196 20262 W AiPipeline: AI inference slow: 787.33 ms
+12-17 23:18:29.443 20196 20262 W AiPipeline: AI inference slow: 871.29 ms
+12-17 23:18:30.236 20196 20262 W AiPipeline: AI inference slow: 792.30 ms
+12-17 23:18:30.236 20196 20262 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=792.30 ms n=25 dets=0
+12-17 23:18:31.021 20196 20262 W AiPipeline: AI inference slow: 784.32 ms
+12-17 23:18:31.807 20196 20262 W AiPipeline: AI inference slow: 785.11 ms
+12-17 23:18:32.608 20196 20262 W AiPipeline: AI inference slow: 801.57 ms
+12-17 23:18:33.407 20196 20262 W AiPipeline: AI inference slow: 798.66 ms
+12-17 23:18:34.184 20196 20262 W AiPipeline: AI inference slow: 776.41 ms
+12-17 23:18:34.966 20196 20262 W AiPipeline: AI inference slow: 781.81 ms
+12-17 23:18:35.759 20196 20262 W AiPipeline: AI inference slow: 792.57 ms
+12-17 23:18:36.539 20196 20262 W AiPipeline: AI inference slow: 779.23 ms
+12-17 23:18:37.320 20196 20262 W AiPipeline: AI inference slow: 781.42 ms
+12-17 23:18:38.107 20196 20262 W AiPipeline: AI inference slow: 786.22 ms
+12-17 23:18:38.886 20196 20262 W AiPipeline: AI inference slow: 778.39 ms
+12-17 23:18:39.682 20196 20262 W AiPipeline: AI inference slow: 795.84 ms
+12-17 23:18:40.491 20196 20262 W AiPipeline: AI inference slow: 808.37 ms
+12-17 23:18:41.268 20196 20262 W AiPipeline: AI inference slow: 776.72 ms
+12-17 23:18:42.048 20196 20262 W AiPipeline: AI inference slow: 779.91 ms
+12-17 23:18:42.826 20196 20262 W AiPipeline: AI inference slow: 777.74 ms
+12-17 23:18:43.601 20196 20262 W AiPipeline: AI inference slow: 774.62 ms
+12-17 23:18:44.385 20196 20262 W AiPipeline: AI inference slow: 783.38 ms
+12-17 23:18:45.166 20196 20262 W AiPipeline: AI inference slow: 781.07 ms
+12-17 23:18:45.949 20196 20262 W AiPipeline: AI inference slow: 783.06 ms
+12-17 23:18:46.746 20196 20262 W AiPipeline: AI inference slow: 796.55 ms
+12-17 23:18:47.524 20196 20262 W AiPipeline: AI inference slow: 777.42 ms
+12-17 23:18:48.301 20196 20262 W AiPipeline: AI inference slow: 776.80 ms
+12-17 23:18:49.086 20196 20262 W AiPipeline: AI inference slow: 784.39 ms
+12-17 23:18:49.875 20196 20262 W AiPipeline: AI inference slow: 788.29 ms
+12-17 23:18:49.875 20196 20262 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=788.29 ms n=50 dets=0
+12-17 23:18:50.666 20196 20262 W AiPipeline: AI inference slow: 790.12 ms
+12-17 23:18:51.446 20196 20262 W AiPipeline: AI inference slow: 780.51 ms
+12-17 23:18:52.225 20196 20262 W AiPipeline: AI inference slow: 778.30 ms
+12-17 23:18:53.000 20196 20262 W AiPipeline: AI inference slow: 774.97 ms
+12-17 23:18:53.786 20196 20262 W AiPipeline: AI inference slow: 785.35 ms
+12-17 23:18:54.590 20196 20262 W AiPipeline: AI inference slow: 803.31 ms
+12-17 23:18:55.366 20196 20262 W AiPipeline: AI inference slow: 776.06 ms
+12-17 23:18:56.149 20196 20262 W AiPipeline: AI inference slow: 782.09 ms
+12-17 23:18:56.928 20196 20262 W AiPipeline: AI inference slow: 779.25 ms
+12-17 23:18:57.705 20196 20262 W AiPipeline: AI inference slow: 776.05 ms
+12-17 23:18:58.490 20196 20262 W AiPipeline: AI inference slow: 785.59 ms
+12-17 23:18:59.283 20196 20262 W AiPipeline: AI inference slow: 792.72 ms
+12-17 23:19:00.063 20196 20262 W AiPipeline: AI inference slow: 779.11 ms
+12-17 23:19:00.853 20196 20262 W AiPipeline: AI inference slow: 789.67 ms
+12-17 23:19:01.645 20196 20262 W AiPipeline: AI inference slow: 792.27 ms
+12-17 23:19:02.423 20196 20262 W AiPipeline: AI inference slow: 777.41 ms
+12-17 23:19:03.211 20196 20262 W AiPipeline: AI inference slow: 787.37 ms
+12-17 23:19:04.014 20196 20262 W AiPipeline: AI inference slow: 802.63 ms
+12-17 23:19:04.821 20196 20262 W AiPipeline: AI inference slow: 806.78 ms
+12-17 23:19:05.595 20196 20262 W AiPipeline: AI inference slow: 773.76 ms
+12-17 23:19:06.377 20196 20262 W AiPipeline: AI inference slow: 781.54 ms
+12-17 23:19:07.166 20196 20262 W AiPipeline: AI inference slow: 788.90 ms
+12-17 23:19:07.945 20196 20262 W AiPipeline: AI inference slow: 778.36 ms
+12-17 23:19:08.725 20196 20262 W AiPipeline: AI inference slow: 780.00 ms
+12-17 23:19:09.513 20196 20262 W AiPipeline: AI inference slow: 787.08 ms
+12-17 23:19:09.513 20196 20262 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=787.08 ms n=75 dets=0
+12-17 23:19:10.298 20196 20262 W AiPipeline: AI inference slow: 784.67 ms
+12-17 23:19:11.077 20196 20262 W AiPipeline: AI inference slow: 779.15 ms
+12-17 23:19:11.859 20196 20262 W AiPipeline: AI inference slow: 781.21 ms
+12-17 23:19:12.640 20196 20262 W AiPipeline: AI inference slow: 780.61 ms
+12-17 23:19:13.417 20196 20262 W AiPipeline: AI inference slow: 777.18 ms
+12-17 23:19:14.204 20196 20262 W AiPipeline: AI inference slow: 786.20 ms
+12-17 23:19:14.981 20196 20262 W AiPipeline: AI inference slow: 776.71 ms
+12-17 23:19:15.757 20196 20262 W AiPipeline: AI inference slow: 775.72 ms
+12-17 23:19:16.538 20196 20262 W AiPipeline: AI inference slow: 780.40 ms
+12-17 23:19:17.315 20196 20262 W AiPipeline: AI inference slow: 777.10 ms
+12-17 23:19:18.112 20196 20262 W AiPipeline: AI inference slow: 795.74 ms
+12-17 23:19:18.898 20196 20262 W AiPipeline: AI inference slow: 786.15 ms
+12-17 23:19:19.677 20196 20262 W AiPipeline: AI inference slow: 778.64 ms
+12-17 23:19:20.454 20196 20262 W AiPipeline: AI inference slow: 776.18 ms
+12-17 23:19:21.239 20196 20262 W AiPipeline: AI inference slow: 784.67 ms
+12-17 23:19:22.014 20196 20262 W AiPipeline: AI inference slow: 774.91 ms
+12-17 23:19:22.791 20196 20262 W AiPipeline: AI inference slow: 776.19 ms
+12-17 23:19:23.575 20196 20262 W AiPipeline: AI inference slow: 783.80 ms
+12-17 23:19:24.352 20196 20262 W AiPipeline: AI inference slow: 777.14 ms
+12-17 23:19:25.134 20196 20262 W AiPipeline: AI inference slow: 781.23 ms
+12-17 23:19:25.920 20196 20262 W AiPipeline: AI inference slow: 786.28 ms
+12-17 23:19:26.701 20196 20262 W AiPipeline: AI inference slow: 780.29 ms
+12-17 23:19:27.489 20196 20262 W AiPipeline: AI inference slow: 787.85 ms
+12-17 23:19:28.278 20196 20262 W AiPipeline: AI inference slow: 788.01 ms
+12-17 23:19:29.054 20196 20262 W AiPipeline: AI inference slow: 775.66 ms
+12-17 23:19:29.054 20196 20262 I AiPipeline: AI pipeline: model=yolo delegate=cpu ready=true infer=775.66 ms n=100 dets=0
+12-17 23:19:29.829 20196 20262 W AiPipeline: AI inference slow: 775.00 ms
+12-17 23:19:30.614 20196 20262 W AiPipeline: AI inference slow: 784.74 ms

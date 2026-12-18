@@ -1,0 +1,11 @@
+--------- beginning of system
+--------- beginning of main
+12-17 23:29:16.069 20656 20722 I AiPipeline: input shape=[1, 256, 256, 3] mode=yolo
+12-17 23:29:16.069 20656 20722 I AiPipeline: model loaded: model=yolo delegate=gpu
+12-17 23:29:16.367 20656 20722 I AiPipeline: GPU warmup inference: 3121 ms
+12-17 23:29:28.607 20656 20722 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=193.86 ms n=25 dets=0
+12-17 23:29:41.464 20656 20722 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=220.44 ms n=50 dets=0
+12-17 23:29:54.455 20656 20722 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=205.76 ms n=75 dets=0
+12-17 23:30:07.477 20656 20722 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=223.55 ms n=100 dets=0
+12-17 23:30:20.659 20656 20722 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=258.82 ms n=125 dets=0
+12-17 23:30:33.746 20656 20722 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=220.49 ms n=150 dets=0

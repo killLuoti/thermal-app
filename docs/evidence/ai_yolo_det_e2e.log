@@ -1,0 +1,6 @@
+12-17 22:53:18.777 19521 19586 I AiPipeline: input shape=[1, 4, 4, 3] mode=yolo
+12-17 22:53:18.777 19521 19586 I AiPipeline: model loaded: model=yolo delegate=gpu
+12-17 22:53:19.718 19521 19586 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=3.74 ms n=25 dets=1
+12-17 22:53:20.743 19521 19586 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=4.74 ms n=50 dets=1
+12-17 22:53:21.767 19521 19586 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=4.00 ms n=75 dets=1
+12-17 22:53:22.805 19521 19586 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=4.13 ms n=100 dets=1

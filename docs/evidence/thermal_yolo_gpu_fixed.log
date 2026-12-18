@@ -1,0 +1,12 @@
+12-18 00:17:48.541 21369 21435 I tflite  : Created TensorFlow Lite delegate for GPU.
+12-18 00:17:48.583 21369 21435 I tflite  : Initialized TensorFlow Lite runtime.
+12-18 00:17:48.605 21369 21435 I tflite  : Replacing 280 out of 280 node(s) with delegate (TfLiteGpuDelegateV2) node, yielding 1 partitions for the whole graph.
+12-18 00:17:55.322 21369 21435 I tflite  : Initialized OpenCL-based API.
+12-18 00:17:55.363 21369 21435 I tflite  : Created 1 GPU delegate kernels.
+12-18 00:17:55.373 21369 21435 I AiPipeline: input shape=[1, 256, 256, 3] mode=yolo
+12-18 00:17:55.373 21369 21435 I AiPipeline: model loaded: model=yolo delegate=gpu
+12-18 00:17:55.612 21369 21435 I AiPipeline: GPU warmup inference: 7150 ms
+12-18 00:18:08.424 21369 21435 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=361.83 ms n=25 dets=3
+12-18 00:18:27.771 21369 21435 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=189.14 ms n=50 dets=3
+12-18 00:18:40.019 21369 21435 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=231.47 ms n=75 dets=3
+12-18 00:18:52.158 21369 21435 I AiPipeline: AI pipeline: model=yolo delegate=gpu ready=true infer=185.24 ms n=100 dets=3

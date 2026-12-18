@@ -1,0 +1,17 @@
+# Gradle / build outputs
+.gradle/
+.kotlin/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+captures/
+*.bak
+*.pre_ui
+# Signing material (keep secret, never commit)
+signing/
+# Release binaries (distributed separately in dist/)
+dist/*.apk
+# Local scratch
+*.log.bak

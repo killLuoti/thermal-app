@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <usb-device vendor-id="11231" />
+    <usb-device vendor-id="1317" />
+    <usb-device product-id="320" vendor-id="11231" />
+    <usb-device product-id="321" vendor-id="11231" />
+    <usb-device product-id="322" vendor-id="11231" />
+    <usb-device product-id="323" vendor-id="11231" />
+    <usb-device product-id="324" vendor-id="11231" />
+    <usb-device product-id="325" vendor-id="11231" />
+    <usb-device product-id="326" vendor-id="11231" />
+    <usb-device product-id="327" vendor-id="11231" />
+    <usb-device product-id="328" vendor-id="11231" />
+    <usb-device product-id="329" vendor-id="11231" />
+</resources>

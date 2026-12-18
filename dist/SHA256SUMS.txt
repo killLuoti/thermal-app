@@ -1,0 +1,1 @@
+27389c8ea831c3f0d897e4867b9ad636487dbeac1288a55f72f33b46f5b973ac  dist/ThermalCamera-v1.0.0.apk

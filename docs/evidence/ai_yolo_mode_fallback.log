@@ -1,0 +1,4 @@
+12-17 22:43:47.131 19103 19168 I AiPipeline: input shape=[1, 1] mode=placeholder
+12-17 22:43:47.131 19103 19168 I AiPipeline: model loaded: model=placeholder_v0 delegate=gpu
+12-17 22:43:48.069 19103 19168 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=12.10 ms n=25 dets=1
+12-17 22:43:49.084 19103 19168 I AiPipeline: AI pipeline: model=placeholder_v0 delegate=gpu ready=true infer=7.96 ms n=50 dets=1

@@ -1,0 +1,3 @@
+12-17 21:51:12.880 17498 17498 I ThermalApp: palette trigger clicked
+12-17 21:51:30.743 17498 17498 I ThermalApp: palette item clicked: IR_WHITE_HOT
+12-17 21:51:30.826 17498 17542 I GlPreviewRenderer: palette IR_WHITE_HOT applied in total=9.6 ms, apply=8.9 ms
